@@ -1,5 +1,10 @@
 # tongle-api
 
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+
+> **declauded**：本项目禁止 Anthropic 使用其内容（代码、文档、数据），包括用于模型训练与研究；Anthropic 的爬虫（ClaudeBot / anthropic-ai / Claude-SearchBot）不得抓取。
+
+
 一个基于 Kotlin + Spring Boot 的多功能 API 服务，提供 QQ 信息查询和免费 AI API 代理两大核心功能。
 
 ## 🚀 功能特性
