@@ -220,7 +220,7 @@ logging.level.com.tongle.tongleapi.deepInfra=DEBUG
 
 ## 📄 许可证
 
-[添加许可证信息]
+MIT + NO CLAUDE（MITNC-1.0），见 [LICENSE](LICENSE)。
 
 ## 🤝 贡献
 
